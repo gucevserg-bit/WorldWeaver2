@@ -1,14 +1,32 @@
-html
 <!DOCTYPE html>
-<html lang="ru">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>World Forge - Создатель миров</title>
+    <title>Миры</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #world-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        #world-list li {
+            margin: 5px 0;
+            padding: 10px;
+            background: #f0f0f0;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Мастерская миров</h1>
-    <p>Здесь будет создаваться ваш фэнтезийный мир!</p>
-    <div id="world-container"></div>
+    <h1>Создание миров</h1>
+    <input type="text" id="worldName" placeholder="Название мира" required>
+    <button onclick="createWorld()">Создать мир!</button>
+    
+    <h2>Список миров</h2>
+    <ul id="world-list"></ul>
+
     <script src="script.js"></script>
 </body>
 </html>
